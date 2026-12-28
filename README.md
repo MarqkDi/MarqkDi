@@ -12,7 +12,7 @@
 
 ### ♤ Languages & Frameworks
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,javascript&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,javascript,typescript,react,tailwind&theme=dark"/>
 </p>
 
 ### ♤ Tools & Ambient

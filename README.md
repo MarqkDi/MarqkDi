@@ -17,7 +17,7 @@
 
 ### ♤ Tools & Ambient
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,figma,idea,linux,vscode&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=git,figma,idea,linux,vscode,postman&theme=dark"/>
 </p>
 
 ---

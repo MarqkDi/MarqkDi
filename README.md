@@ -5,17 +5,26 @@
 </p>
 
 ## ♠ About Me:
-
+<p align="center">
+  Estudante de **Engenharia de Software**, com foco em desenvolvimento back-end e Java. Sempre buscando desenvolver projetos que consolidem meus conhecimentos, transformando cada erro em uma oportunidade de aprendizado e evolução.
+</p>
 ---
 
 ## ♠ Tech Stack:
 
 ### ♤ Languages & Frameworks
+
+#### ◆ Main Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,javascript,typescript,react,tailwind&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=java,spring&theme=dark"/>
 </p>
 
-### ♤ Tools & Ambient
+#### ◈ Currently Exploring
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,react,tailwind&theme=dark"/>
+</p>
+
+### ♤ Tools & Environment
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,figma,idea,linux,vscode,postman&theme=dark"/>
 </p>
@@ -31,16 +40,16 @@
     <img src="https://img.shields.io/badge/LinkedIn-%237e22ce.svg?logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:arielduartewrk@gmail.com">
-    <img src="https://img.shields.io/badge/e--mail-%237e22ce?style=flat&logo=gmail&logoColor=2d3b2a"/>
+    <img src="https://img.shields.io/badge/e--mail-%237e22ce?style=flat&logo=gmail&logoColor=white"/>
   </a>
-  <a href="[https://instagram.com/ariel_marquesdte](https://github.com/MarqkDi)">
+  <a href="https://github.com/MarqkDi">
     <img src="https://img.shields.io/badge/GitHub-%237e22ce.svg?logo=github&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## ♠ Contribuitions:
+## ♠ Contributions:
 ![snake gif](https://github.com/MarqkDi/MarqkDi/blob/output/github-contribution-grid-snake.svg)
 
 ---

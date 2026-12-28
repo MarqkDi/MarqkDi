@@ -6,8 +6,9 @@
 
 ## ♠ About Me:
 <p align="center">
-  Estudante de **Engenharia de Software**, com foco em desenvolvimento back-end e Java. Sempre buscando desenvolver projetos que consolidem meus conhecimentos, transformando cada erro em uma oportunidade de aprendizado e evolução.
+  Estudante de <strong>Engenharia de Software</strong>, com foco em desenvolvimento back-end e Java. Sempre buscando desenvolver projetos que consolidem meus conhecimentos, transformando cada erro em uma oportunidade de aprendizado e evolução.
 </p>
+
 ---
 
 ## ♠ Tech Stack:
